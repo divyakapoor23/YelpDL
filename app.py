@@ -103,11 +103,12 @@ def demo():
             f"Prediction unavailable. Check the checkpoint and hosting settings. {error}"
         )
         return
-    example = st.selectbox("Sample review", ["Write your own", "Positive", "Mixed"])
     samples = {
         "Positive": "The noodles were delicious and the staff made us feel welcome.",
+        "Negative": "The noodles were awful and the staff made us feel unwelcome.",
         "Mixed": "The plate looked lovely but the food arrived cold and the service was slow.",
     }
+    example = st.selectbox("Sample review", ["Write your own", *samples])
     text = st.text_area("Review", samples.get(example, ""), key=example)
     photo = st.file_uploader("Food photo", type=["jpg", "jpeg", "png"])
     location = st.selectbox("City and state", ["Unknown", *bundle[-1]["regions"]])
@@ -119,10 +120,23 @@ def demo():
                     return
                 p, category, rating = infer(bundle, image, text, location)
                 st.image(image, width=280)
-            a, b, c = st.columns(3)
-            a.metric("Positive score", f"{p:.1%}")
-            b.metric("Estimated stars", f"{rating:.1f} / 5")
-            c.metric("Category estimate", category)
+            st.markdown(
+                "**Positive** means 4–5 stars. **Negative** means 1–2 stars. "
+                "Three-star reviews were excluded from training."
+            )
+            sentiment, score = st.columns(2)
+            sentiment.metric(
+                "Predicted sentiment", "Positive" if p >= 0.5 else "Negative"
+            )
+            score.metric("Positive score", f"{p:.1%}")
+            st.write(
+                "Review text drove most predictions in our tests. Photos added little. "
+                "One possible reason is that we paired photos and reviews by restaurant, "
+                "so they can refer to different dishes."
+            )
+            stars, cuisine = st.columns(2)
+            stars.metric("Estimated stars", f"{rating:.1f} / 5")
+            cuisine.metric("Category estimate", category)
             st.caption(
                 "Category and rating are auxiliary estimates. Only sentiment is evaluated here."
             )

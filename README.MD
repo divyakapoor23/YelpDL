@@ -1,6 +1,6 @@
 # Can a restaurant photo improve review sentiment prediction?
 
-[Run the demo locally](#streamlit-app) · [Open on localhost](http://localhost:8501) · [Full results](outputs/summary/ablation_results.csv)
+**[Open the live Streamlit demo](https://yelpdl-ogxvtfjf3qvzdxybnrv2xm.streamlit.app/)** · [Run locally](#streamlit-app) · [Full results](outputs/summary/ablation_results.csv)
 
 **Review text carried most of the signal.** On restaurants the models had never seen, TF-IDF plus logistic regression scored highest. The image + text model averaged 0.9202 macro F1, close to text alone at 0.9183. Adding city and state lowered the mean to 0.9159.
 

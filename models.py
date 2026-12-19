@@ -1,4 +1,5 @@
 """Shared inference and training definitions. No I/O on import."""
+
 import re
 from collections import Counter
 
@@ -32,6 +33,7 @@ def encode(text, vocab):
 
 class Classifier(nn.Module):
     """A common sentiment head over cached vision features and/or review tokens."""
+
     def __init__(self, mode, vocab_size, regions, categories):
         super().__init__()
         self.mode = mode
@@ -46,7 +48,7 @@ class Classifier(nn.Module):
         if mode == MODES[3]:
             self.region = nn.Embedding(regions, 16, padding_idx=0)
             width += 16
-        self.shared = nn.Sequential(nn.Linear(width, 64), nn.ReLU(), nn.Dropout(.3))
+        self.shared = nn.Sequential(nn.Linear(width, 64), nn.ReLU(), nn.Dropout(0.3))
         self.sentiment = nn.Linear(64, 1)
         if mode in MODES[2:]:
             self.category = nn.Linear(64, categories)
@@ -71,11 +73,18 @@ class Classifier(nn.Module):
         hidden = self.shared(torch.cat(inputs, 1))
         output = {"sentiment": self.sentiment(hidden).flatten()}
         if weights is not None:
-            output.update(category=self.category(hidden),
-                          rating=self.rating(hidden).flatten().sigmoid(), attention=weights)
+            output.update(
+                category=self.category(hidden),
+                rating=self.rating(hidden).flatten().sigmoid(),
+                attention=weights,
+            )
         return output
 
 
 def classifier(mode, mappings):
-    return Classifier(mode, len(mappings["vocab"]) + 2, len(mappings["regions"]) + 1,
-                      len(mappings["categories"]) + 1)
+    return Classifier(
+        mode,
+        len(mappings["vocab"]) + 2,
+        len(mappings["regions"]) + 1,
+        len(mappings["categories"]) + 1,
+    )

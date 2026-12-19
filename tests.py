@@ -63,3 +63,42 @@ class PipelineTests(unittest.TestCase):
             frame, {MODES[0]: [[0.9, 0.6, 0.1]], MODES[1]: [[0.1, 0.1, 0.6]]}, 0.8
         )
         self.assertEqual(result.eligible.tolist(), [True, False, False])
+
+
+class LoaderTests(unittest.TestCase):
+    def test_published_tables(self):
+        from app import load_tables
+
+        tables = load_tables()
+        self.assertEqual(
+            set(tables["ablation_results"].model),
+            {*MODES, "Majority", "TF-IDF + logistic"},
+        )
+        self.assertEqual(tables["gap"].pairs.iloc[0], tables["gap_region"].pairs.sum())
+
+    def test_local_and_remote_checkpoint(self):
+        import app
+        import io
+        import hashlib
+        import os
+
+        with TemporaryDirectory() as temp:
+            file = Path(temp) / "app.pt"
+            digest = hashlib.sha256(b"bundle").hexdigest()
+            settings = dict(
+                YELP_CHECKPOINT=str(file),
+                YELP_HF_REPO="org/repo",
+                YELP_MODEL_SHA256=digest,
+            )
+            with patch.dict(os.environ, settings), patch.object(
+                Path, "home", return_value=Path(temp)
+            ), patch.object(
+                app, "urlopen", return_value=io.BytesIO(b"bundle")
+            ) as download:
+                self.assertEqual(app.checkpoint().read_bytes(), b"bundle")
+                self.assertEqual(app.checkpoint().read_bytes(), b"bundle")
+                download.assert_called_once_with(
+                    "https://huggingface.co/org/repo/resolve/main/app.pt", timeout=60
+                )
+                file.write_bytes(b"local")
+                self.assertEqual(app.checkpoint(), file)

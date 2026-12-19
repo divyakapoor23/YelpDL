@@ -18,3 +18,10 @@ venv/
 *.pt
 *.pkl
 .streamlit/secrets.toml
+
+!/outputs/summary/ablation_results.csv
+!/outputs/summary/attention.csv
+!/outputs/summary/gap.csv
+!/outputs/summary/gap_region.csv
+!/outputs/summary/gap_cuisine.csv
+!/outputs/summary/spread.csv

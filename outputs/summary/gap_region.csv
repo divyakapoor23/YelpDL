@@ -1,0 +1,337 @@
+region,pairs,eligible,mismatches,rate
+Philadelphia_PA,495,106,9,0.08490566037735849
+New Orleans_LA,264,64,8,0.125
+Tampa_FL,290,60,8,0.13333333333333333
+Nashville_TN,244,59,7,0.11864406779661017
+Indianapolis_IN,298,56,7,0.125
+Edmonton_AB,182,36,3,0.08333333333333333
+Tucson_AZ,244,34,5,0.14705882352941177
+Saint Louis_MO,134,22,4,0.18181818181818182
+Santa Barbara_CA,101,22,4,0.18181818181818182
+Reno_NV,143,19,5,0.2631578947368421
+St. Louis_MO,62,17,4,0.23529411764705882
+Metairie_LA,57,17,5,0.29411764705882354
+Boise_ID,68,14,5,0.35714285714285715
+Clearwater_FL,68,13,4,0.3076923076923077
+Sparks_NV,33,13,0,0.0
+Saint Petersburg_FL,51,11,2,0.18181818181818182
+St. Petersburg_FL,41,8,3,0.375
+Dunedin_FL,24,7,0,0.0
+Wilmington_DE,35,7,1,0.14285714285714285
+Fishers_IN,26,6,1,0.16666666666666666
+Carmel_IN,30,5,1,0.2
+Clearwater Beach_FL,9,5,0,0.0
+Brentwood_TN,26,5,0,0.0
+Media_PA,11,5,0,0.0
+Antioch_TN,15,5,1,0.2
+Cherry Hill_NJ,36,4,1,0.25
+Meridian_ID,28,4,0,0.0
+Palm Harbor_FL,11,4,1,0.25
+Collingswood_NJ,7,4,2,0.5
+St Petersburg_FL,22,4,1,0.25
+Doylestown_PA,13,4,0,0.0
+Wayne_PA,12,4,0,0.0
+Newark_DE,20,4,0,0.0
+Gretna_LA,16,4,0,0.0
+Smyrna_TN,17,3,1,0.3333333333333333
+Franklin_TN,40,3,1,0.3333333333333333
+Elkins Park_PA,3,3,0,0.0
+Chesterfield_MO,5,3,0,0.0
+North Wales_PA,11,3,0,0.0
+Clayton_MO,9,3,0,0.0
+Brandon_FL,16,3,2,0.6666666666666666
+Glen Mills_PA,5,3,0,0.0
+Levittown_PA,6,3,1,0.3333333333333333
+Apollo Beach_FL,5,3,1,0.3333333333333333
+Oro Valley_AZ,15,3,0,0.0
+Montecito_CA,7,3,1,0.3333333333333333
+Tarpon Springs_FL,11,3,0,0.0
+Seminole_FL,9,3,0,0.0
+Havertown_PA,7,2,0,0.0
+Hockessin_DE,8,2,1,0.5
+New Hope_PA,4,2,1,0.5
+Narberth_PA,6,2,1,0.5
+Oldsmar_FL,5,2,0,0.0
+Safety Harbor_FL,5,2,1,0.5
+St. Pete Beach_FL,5,2,1,0.5
+Temple Terrace_FL,11,2,0,0.0
+Medford_NJ,4,2,0,0.0
+Marlton_NJ,15,2,1,0.5
+Speedway_IN,4,2,2,1.0
+Spanish Springs_NV,3,2,0,0.0
+Plant City_FL,9,2,1,0.5
+Land O' Lakes_FL,3,2,0,0.0
+Land O Lakes_FL,5,2,1,0.5
+Port Richey_FL,9,2,1,0.5
+Lansdowne_PA,7,2,0,0.0
+Norristown_PA,8,2,0,0.0
+Ardmore_PA,4,2,1,0.5
+Voorhees_NJ,4,2,0,0.0
+West Chester_PA,25,2,0,0.0
+Warminster_PA,13,2,0,0.0
+Belleville_IL,7,2,0,0.0
+Sanatoga_PA,3,1,0,0.0
+Warrington_PA,9,1,1,1.0
+Riverview_FL,16,1,1,1.0
+Royersford_PA,6,1,0,0.0
+Hendersonville_TN,10,1,0,0.0
+Waterloo_IL,2,1,0,0.0
+Haverford_PA,1,1,1,1.0
+Harvey_LA,13,1,0,0.0
+Bala Cynwyd_PA,5,1,0,0.0
+McCordsville_IN,2,1,0,0.0
+Haddonfield_NJ,7,1,0,0.0
+Holiday_FL,3,1,0,0.0
+Gulfport_FL,2,1,1,1.0
+Bristol_PA,5,1,0,0.0
+Brookhaven_PA,6,1,0,0.0
+Goleta_CA,5,1,1,1.0
+Whitestown_IN,4,1,0,0.0
+Blue Bell_PA,4,1,1,1.0
+Huntingdon Valley_PA,3,1,0,0.0
+Marcus Hook_PA,2,1,0,0.0
+King of Prussia_PA,9,1,0,0.0
+Lawrence_NJ,2,1,0,0.0
+Pinellas Park_FL,8,1,0,0.0
+Largo_FL,14,1,0,0.0
+Bensalem_PA,7,1,0,0.0
+Lutz_FL,12,1,0,0.0
+La Vergne_TN,9,1,0,0.0
+Plymouth Meeting_PA,4,1,0,0.0
+Berwyn_PA,1,1,0,0.0
+Avon_IN,8,1,0,0.0
+Kenneth City_FL,1,1,0,0.0
+Kenner_LA,8,1,0,0.0
+Jefferson_LA,3,1,1,1.0
+Pennsburg_PA,1,1,1,1.0
+Blackwood_NJ,1,1,1,1.0
+Indian Rocks Beach_FL,6,1,0,0.0
+Maplewood_MO,11,1,0,0.0
+Brownsburg_IN,8,1,0,0.0
+West Deptford_NJ,2,1,0,0.0
+Sewell_NJ,3,1,1,1.0
+Exton_PA,18,1,0,0.0
+Eagle_ID,6,1,0,0.0
+St Louis_MO,10,1,0,0.0
+Conshohocken_PA,9,1,0,0.0
+St Charles_MO,2,1,0,0.0
+Turnersville_NJ,7,1,0,0.0
+St Albert_AB,1,1,0,0.0
+Mount Laurel_NJ,10,1,0,0.0
+Springfield_PA,10,1,0,0.0
+St.Petersburg_FL,2,1,0,0.0
+Trinity_FL,2,1,0,0.0
+University City_MO,2,1,0,0.0
+Mount Juliet_TN,10,1,0,0.0
+Upper Darby_PA,3,1,0,0.0
+Valley Park_MO,3,1,0,0.0
+Newtown_PA,7,1,0,0.0
+Valrico_FL,4,1,0,0.0
+Frazer_PA,5,1,0,0.0
+Camden_NJ,1,1,0,0.0
+Trenton_NJ,3,1,0,0.0
+Creve Coeur_MO,5,1,0,0.0
+Town And Country_MO,1,1,0,0.0
+Des Peres_MO,10,1,0,0.0
+Willow Grove_PA,12,1,0,0.0
+Nolensville_TN,2,1,0,0.0
+Sherwood Park_AB,16,1,1,1.0
+Perkiomenville_PA,1,0,0,
+Phoenixville_PA,7,0,0,
+O'fallon_IL,1,0,0,
+Zephyrhills_FL,2,0,0,
+O'Fallon_IL,2,0,0,
+Yardley_PA,4,0,0,
+O Fallon_IL,6,0,0,
+Picture Rocks_AZ,1,0,0,
+Perkasie_PA,5,0,0,
+Woodlyn_PA,2,0,0,
+Pennsylvania_PA,2,0,0,
+Pennsville Township_NJ,1,0,0,
+PINELLAS PARK_FL,4,0,0,
+Pine Hill_NJ,4,0,0,
+Olivette_MO,3,0,0,
+Whites Creek_TN,1,0,0,
+Wood River_IL,1,0,0,
+Whiteland_IN,1,0,0,
+Paoli_PA,4,0,0,
+Paulsboro_NJ,3,0,0,
+White House_TN,1,0,0,
+Odessa_FL,2,0,0,
+Oaks_PA,3,0,0,
+Williamstown_NJ,1,0,0,
+Pennsauken_NJ,2,0,0,
+Oaklyn_NJ,3,0,0,
+Wyncote_PA,2,0,0,
+Tierra Verde_FL,1,0,0,
+River Ridge_LA,2,0,0,
+Plainfield_IN,9,0,0,
+St. Albert_AB,1,0,0,
+Sicklerville_NJ,1,0,0,
+Verdi_NV,1,0,0,
+Souderton_PA,2,0,0,
+Spring Hill_FL,8,0,0,
+Springfield_TN,4,0,0,
+St Louis Downtown_MO,1,0,0,
+St Pete Beach_FL,1,0,0,
+Tuscon_AZ,3,0,0,
+St. Charles_MO,8,0,0,
+Wesley chapel_FL,1,0,0,
+Troy_IL,1,0,0,
+Trevose_PA,2,0,0,
+Stowe_PA,1,0,0,
+Sun City Center_FL,1,0,0,
+Talleyville_DE,3,0,0,
+Tampa Bay_FL,1,0,0,
+Treasure Island_FL,1,0,0,
+Tinicum_PA,1,0,0,
+Shiloh_IL,2,0,0,
+Villanova_PA,1,0,0,
+Sellersville_PA,2,0,0,
+Seffner_FL,2,0,0,
+Wesley Chapel_FL,6,0,0,
+Pleasant View_TN,1,0,0,
+Pottstown_PA,14,0,0,
+Prospect Park_PA,2,0,0,
+RADNOR_PA,1,0,0,
+Radnor_PA,2,0,0,
+Webster Groves_MO,4,0,0,
+Richboro_PA,3,0,0,
+Richmond Heights_MO,3,0,0,
+Thorndale_PA,2,0,0,
+Ruskin_FL,1,0,0,
+ST. PETE BEACH_FL,1,0,0,
+ST. PETERSBURG_FL,3,0,0,
+Saint Albert_AB,1,0,0,
+Saint Ann_MO,3,0,0,
+Saint Charles_MO,11,0,0,
+Saint Pete Beach_FL,3,0,0,
+Abington_PA,4,0,0,
+Madeira Beach_FL,10,0,0,
+North Redington Beach_FL,1,0,0,
+Earth City_MO,2,0,0,
+Clementon_NJ,3,0,0,
+Collegeville_PA,8,0,0,
+Collinsville_IL,4,0,0,
+Crestwood_MO,2,0,0,
+Croydon_PA,2,0,0,
+Cumberland_IN,1,0,0,
+Dade City_FL,1,0,0,
+Delran_NJ,2,0,0,
+Deptford_NJ,1,0,0,
+Downingtown_PA,8,0,0,
+Downtown_LA,1,0,0,
+Drexel Hill_PA,3,0,0,
+Dublin_PA,1,0,0,
+East Edmonton_AB,2,0,0,
+Chester Springs_PA,1,0,0,
+East Norriton_PA,1,0,0,
+East St. Louis_IL,1,0,0,
+Edgewater Park_NJ,1,0,0,
+Edwardsville_IL,6,0,0,
+Elsmere_DE,2,0,0,
+Essington_PA,1,0,0,
+Fairless Hills_PA,5,0,0,
+Fairview Heights_IL,4,0,0,
+Fairview Hts_IL,1,0,0,
+Feasterville Trevose_PA,2,0,0,
+Feasterville-Trevose_PA,3,0,0,
+Feasterville_PA,8,0,0,
+Fenton_MO,6,0,0,
+Cinnaminson_NJ,2,0,0,
+Chalmette_LA,3,0,0,
+Florissant_MO,17,0,0,
+Bellmawr_NJ,3,0,0,
+Alton_IL,4,0,0,
+Ambler_PA,3,0,0,
+Arabi_LA,1,0,0,
+Arnold_MO,6,0,0,
+Ashland City_TN,1,0,0,
+Audubon_NJ,1,0,0,
+Audubon_PA,4,0,0,
+Avondale_LA,2,0,0,
+Avondale_PA,4,0,0,
+BRANDON_FL,3,0,0,
+Ballwin_MO,9,0,0,
+Barrington_NJ,3,0,0,
+Bellevue_TN,1,0,0,
+Berkeley_MO,1,0,0,
+Chalfont_PA,2,0,0,
+Berlin_NJ,2,0,0,
+Bethalto_IL,1,0,0,
+Bordentown_NJ,7,0,0,
+Boyertown_PA,1,0,0,
+Brentwood_MO,5,0,0,
+Bridgeton_MO,2,0,0,
+Broomall_PA,7,0,0,
+Burlington_NJ,3,0,0,
+Cahokia_IL,2,0,0,
+Carney's Point_NJ,3,0,0,
+Carpinteria_CA,2,0,0,
+Cedar Brook_NJ,1,0,0,
+Chadds Ford_PA,1,0,0,
+Ferguson_MO,2,0,0,
+Folcroft_PA,1,0,0,
+Newtown Square_PA,4,0,0,
+Mantua_NJ,3,0,0,
+King Of Prussia_PA,4,0,0,
+Kirkwood_MO,4,0,0,
+Kulpsville_PA,1,0,0,
+Langhorne_PA,4,0,0,
+Lansdale_PA,4,0,0,
+Lawrence Township_NJ,1,0,0,
+Lindenwold_NJ,1,0,0,
+Lithia_FL,1,0,0,
+Affton_MO,1,0,0,
+Madison_TN,6,0,0,
+Magnolia_NJ,1,0,0,
+Malvern_PA,7,0,0,
+Manayunk_PA,1,0,0,
+Maple Shade_NJ,9,0,0,
+Jenkintown_PA,1,0,0,
+Marana_AZ,1,0,0,
+Maryland Heights_MO,2,0,0,
+Mascoutah_IL,1,0,0,
+Montgomeryville_PA,3,0,0,
+Moorestown_NJ,1,0,0,
+Mooresville_IN,1,0,0,
+Mount Ephraim_NJ,2,0,0,
+Mount Holly_NJ,5,0,0,
+Mt Juliet_TN,3,0,0,
+Mullica Hill_NJ,2,0,0,
+New Castle_DE,6,0,0,
+New Port Richey_FL,5,0,0,
+Newport_DE,1,0,0,
+Kennett Square_PA,7,0,0,
+Ivyland_PA,1,0,0,
+Folsom_PA,3,0,0,
+Greenville_DE,1,0,0,
+Freeburg_IL,1,0,0,
+Gallatin_TN,13,0,0,
+Garden City_ID,1,0,0,
+Garnet Valley_PA,2,0,0,
+Gibbstown_NJ,4,0,0,
+Glassboro_NJ,4,0,0,
+Glen Carbon_IL,4,0,0,
+Glenside_PA,4,0,0,
+Gloucester City_NJ,1,0,0,
+Gloucester Township_NJ,3,0,0,
+Goodlettsville_TN,5,0,0,
+Green Park_MO,1,0,0,
+Green Valley_AZ,4,0,0,
+Greenwood_IN,21,0,0,
+Isla Vista_CA,6,0,0,
+Haddon Heights_NJ,2,0,0,
+Haddon Township_NJ,1,0,0,
+Hamilton_NJ,2,0,0,
+Harahan_LA,3,0,0,
+Hatboro_PA,8,0,0,
+Hatfield_PA,2,0,0,
+Hermitage_TN,8,0,0,
+Hernando Beach_FL,1,0,0,
+Hilltown_PA,1,0,0,
+Horsham_PA,3,0,0,
+Hudson_FL,2,0,0,
+Imperial_MO,1,0,0,
+Indian Shores_FL,1,0,0,
+Zionsville_IN,7,0,0,

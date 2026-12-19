@@ -105,6 +105,8 @@ def report(test, features, scores, attention, args):
                 eligible=frame.eligible.sum(),
                 mismatches=len(cases),
                 sampled=len(audit),
+                image_positive=int((cases.image_prob >= 0.5).sum()),
+                text_correct=int(((cases.text_prob >= 0.5) == cases.target).sum()),
             )
         ]
     ).to_csv(out / "gap.csv", index=False)

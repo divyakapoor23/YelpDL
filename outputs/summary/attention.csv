@@ -1,0 +1,3 @@
+model,mean_peak,seed_sd
+Image + Text,0.09427172,0.0053102938
+Image + Text + Region,0.091825195,0.011650168

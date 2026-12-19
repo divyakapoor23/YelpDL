@@ -1,0 +1,182 @@
+cuisine,pairs,eligible,mismatches,rate
+Nightlife,199,47,12,0.2553191489361702
+Breakfast & Brunch,165,36,2,0.05555555555555555
+Bars,143,35,9,0.2571428571428571
+Seafood,111,31,3,0.0967741935483871
+Sandwiches,210,30,2,0.06666666666666667
+Mexican,172,30,4,0.13333333333333333
+Italian,138,28,3,0.10714285714285714
+American (Traditional),228,26,3,0.11538461538461539
+Pizza,214,24,3,0.125
+Japanese,80,21,2,0.09523809523809523
+American (New),167,20,4,0.2
+Sushi Bars,55,19,4,0.21052631578947367
+Cafes,78,17,1,0.058823529411764705
+Asian Fusion,53,17,4,0.23529411764705882
+Desserts,44,16,2,0.125
+Coffee & Tea,61,15,4,0.26666666666666666
+Thai,55,13,2,0.15384615384615385
+Vegetarian,50,13,0,0.0
+Event Planning & Services,90,13,1,0.07692307692307693
+Chinese,62,12,3,0.25
+Salad,94,12,0,0.0
+French,24,12,0,0.0
+Steakhouses,57,10,4,0.4
+Greek,34,10,2,0.2
+Burgers,143,10,3,0.3
+Juice Bars & Smoothies,33,9,2,0.2222222222222222
+Wine Bars,26,9,1,0.1111111111111111
+Fast Food,191,8,0,0.0
+Ice Cream & Frozen Yogurt,34,8,0,0.0
+Cocktail Bars,27,8,2,0.25
+Vietnamese,42,7,1,0.14285714285714285
+Indian,30,7,0,0.0
+Korean,17,6,1,0.16666666666666666
+Chicken Wings,102,6,1,0.16666666666666666
+Mediterranean,37,6,1,0.16666666666666666
+Cajun/Creole,34,6,1,0.16666666666666666
+Ethnic Food,16,6,1,0.16666666666666666
+Barbeque,40,6,1,0.16666666666666666
+Hot Pot,9,5,0,0.0
+Beer,25,5,0,0.0
+Tapas Bars,14,5,2,0.4
+Specialty Food,22,5,0,0.0
+Spanish,7,5,0,0.0
+Poke,10,5,0,0.0
+Buffets,22,5,3,0.6
+Soup,27,5,1,0.2
+Vegan,19,5,0,0.0
+Gluten-Free,17,5,0,0.0
+Delis,40,5,1,0.2
+Tacos,21,4,1,0.25
+Bakeries,29,4,0,0.0
+Farmers Market,4,4,1,0.25
+Imported Food,6,4,0,0.0
+Latin American,19,4,1,0.25
+Arts & Entertainment,10,3,1,0.3333333333333333
+Food Delivery Services,21,3,0,0.0
+Diners,29,3,1,0.3333333333333333
+Canadian (New),12,3,0,0.0
+Food Court,7,3,0,0.0
+Tapas/Small Plates,17,3,1,0.3333333333333333
+Caribbean,14,3,0,0.0
+Comfort Food,15,3,1,0.3333333333333333
+Brasseries,8,3,0,0.0
+Hawaiian,9,3,0,0.0
+Hot Dogs,19,3,2,0.6666666666666666
+Caterers,39,3,1,0.3333333333333333
+New Mexican Cuisine,11,3,1,0.3333333333333333
+Acai Bowls,5,2,1,0.5
+Local Flavor,4,2,1,0.5
+Middle Eastern,15,2,1,0.5
+Persian/Iranian,2,2,0,0.0
+Pubs,16,2,0,0.0
+Seafood Markets,4,2,0,0.0
+Soul Food,10,2,0,0.0
+Sports Bars,24,2,0,0.0
+Tex-Mex,28,2,1,0.5
+Turkish,3,2,0,0.0
+Wineries,3,2,0,0.0
+Gastropubs,11,2,0,0.0
+Wraps,8,2,0,0.0
+Cupcakes,3,2,1,0.5
+Bubble Tea,8,2,0,0.0
+Cheesesteaks,15,2,0,0.0
+Filipino,11,2,0,0.0
+Cambodian,6,2,0,0.0
+Coffee Roasteries,3,2,0,0.0
+Flowers & Gifts,4,2,0,0.0
+Donuts,24,2,2,1.0
+British,5,2,0,0.0
+Food Stands,13,2,0,0.0
+Dim Sum,4,2,1,0.5
+Cuban,4,2,0,0.0
+Convenience Stores,5,1,0,0.0
+Pakistani,7,1,1,1.0
+Creperies,3,1,0,0.0
+Pan Asian,5,1,0,0.0
+Party & Event Planning,1,1,0,0.0
+Garage Door Services,3,1,0,0.0
+Colombian,4,1,0,0.0
+Peruvian,3,1,1,1.0
+Noodles,9,1,0,0.0
+Patisserie/Cake Shop,6,1,0,0.0
+Puerto Rican,4,1,1,1.0
+Ramen,16,1,1,1.0
+Reiki,2,1,0,0.0
+Malaysian,1,1,0,0.0
+Chicken Shop,22,1,0,0.0
+Candy Stores,3,1,0,0.0
+Butcher,4,1,0,0.0
+Southern,16,1,0,0.0
+Books,1,1,0,0.0
+Beer Tours,1,1,0,0.0
+Beer Bar,10,1,0,0.0
+African,2,1,0,0.0
+Restaurant Supplies,3,1,1,1.0
+Health Markets,5,1,0,0.0
+Dive Bars,5,1,0,0.0
+Grocery,8,1,0,0.0
+Live/Raw Food,5,1,0,0.0
+Laotian,2,1,0,0.0
+Kosher,5,1,0,0.0
+Hotels,3,1,1,1.0
+Food Trucks,8,1,0,0.0
+Jazz & Blues,5,1,0,0.0
+Hotels & Travel,6,1,1,1.0
+Fondue,2,0,0,
+Taiwanese,1,0,0,
+Beverage Store,1,0,0,
+Szechuan,3,0,0,
+Meat Shops,5,0,0,
+Street Vendors,2,0,0,
+Breweries,15,0,0,
+Brewpubs,2,0,0,
+Halal,8,0,0,
+Afghan,1,0,0,
+German,1,0,0,
+Basque,7,0,0,
+Tea Rooms,2,0,0,
+Teppanyaki,1,0,0,
+Hookah Bars,2,0,0,
+Bagels,21,0,0,
+Themed Cafes,1,0,0,
+Tiki Bars,2,0,0,
+Automotive,3,0,0,
+Art Galleries,4,0,0,
+Armenian,1,0,0,
+Venues & Event Spaces,3,0,0,
+Argentine,5,0,0,
+Waffles,3,0,0,
+Arabic,7,0,0,
+Gas Stations,4,0,0,
+Burmese,2,0,0,
+Shaved Ice,1,0,0,
+Smokehouse,1,0,0,
+Singaporean,2,0,0,
+Lounges,4,0,0,
+Dance Clubs,1,0,0,
+Music Venues,3,0,0,
+Oriental,1,0,0,
+Other,2,0,0,
+Kebab,2,0,0,
+Karaoke,1,0,0,
+Pasta Shops,1,0,0,
+Donairs,1,0,0,
+Japanese Curry,1,0,0,
+Colleges & Universities,1,0,0,
+Education,2,0,0,
+Pop-Up Restaurants,1,0,0,
+Portuguese,3,0,0,
+Cideries,1,0,0,
+Irish Pub,1,0,0,
+Irish,4,0,0,
+Empanadas,6,0,0,
+Ethiopian,3,0,0,
+Falafel,1,0,0,
+Salvadoran,2,0,0,
+Sardinian,1,0,0,
+Fish & Chips,9,0,0,
+Czech,1,0,0,
+Shopping,3,0,0,
+Fruits & Veggies,3,0,0,

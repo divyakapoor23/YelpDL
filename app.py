@@ -187,6 +187,13 @@ def gap(data):
         st.caption(
             f"{int(row.mismatches):,} disagreements. Pairing is by restaurant. The dish and visit may differ."
         )
+        if row.mismatches:
+            st.write(
+                f"Of these disagreements, {int(row.image_positive):,} had a positive image prediction "
+                f"and a negative text prediction. The text prediction matched the star group "
+                f"in {int(row.text_correct):,} cases. A model that frequently predicts positive "
+                "can produce this pattern even when photos convey little about the review."
+            )
     by = st.radio("Group by", ["region", "cuisine"], horizontal=True)
     table = data["gap_" + by]
     display = table[table.eligible >= 10].head(15)

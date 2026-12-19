@@ -13,3 +13,8 @@ __pycache__/
 .venv/
 venv/
 .Rproj.user/
+/Data/
+/runs/
+*.pt
+*.pkl
+.streamlit/secrets.toml

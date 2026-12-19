@@ -1,6 +1,6 @@
 # Can a restaurant photo improve review sentiment prediction?
 
-This academic project compares a food photo, review text and city/state metadata on Yelp restaurants held out from training. The target is a review's star group. One and two stars count as negative, four and five as positive. Three-star reviews are excluded.
+This project compares a food photo, review text and city/state metadata on Yelp restaurants held out from training. The target is a review's star group. One and two stars count as negative, four and five as positive. Three-star reviews are excluded.
 
 ## Held-out results
 

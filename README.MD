@@ -4,6 +4,8 @@
 
 **Review text carried most of the signal.** On restaurants the models had never seen, TF-IDF plus logistic regression scored highest. The image + text model averaged 0.9202 macro F1, close to text alone at 0.9183. Adding city and state lowered the mean to 0.9159.
 
+This project compares a food photo, review text and city/state metadata on Yelp restaurants held out from training. The target is a review's star group. One and two stars count as negative, four and five as positive. Three-star reviews are excluded.
+
 ## Held-out results
 
 The test set contains 4,446 pairs from 2,508 restaurants. Because 70.4% of the reviews are positive, always predicting positive earns 0.8264 positive F1 while missing every negative review. **Macro F1** gives the two classes equal weight.
